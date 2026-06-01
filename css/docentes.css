@@ -1,0 +1,252 @@
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+
+body{
+
+
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+color: #222;
+
+}
+
+/* HEADER */
+
+header{
+
+background-color: #08545f;
+
+padding: 25px 30px;
+
+border: 3px solid #021a54;
+
+box-shadow: 0px 4px 10px rgba(70, 10, 10, 0.2);
+
+}
+
+.encabezado{
+
+display: flex;
+
+align-items: center;
+
+}
+
+.logo{
+
+width: 130px;
+
+margin-right: 40px;
+
+transition: 0.3s;
+
+}
+
+.logo:hover{
+
+transform: scale(1.05);
+
+}
+
+.encabezado h1{
+
+font-size: 38px;
+
+color: #101b2c;
+
+font-weight: bold;
+
+line-height: 1.3;
+
+}
+
+/* MENU */
+
+nav{
+
+background-color: #0f213d;
+
+padding: 15px 40px;
+
+position: sticky;
+
+top: 0;
+
+z-index: 1000;
+
+}
+
+nav ul{
+
+list-style: none;
+
+display: flex;
+
+justify-content: flex-end;
+
+flex-wrap: wrap;
+
+gap: 15px;
+
+}
+
+nav a{
+
+text-decoration: none;
+
+background: linear-gradient(to bottom, #29ba08, #07a671);
+
+padding: 14px 22px;
+
+border-radius: 10px;
+
+font-size: 18px;
+
+font-weight: bold;
+
+color: black;
+
+transition: 0.3s;
+
+display: inline-block;
+
+}
+
+nav a:hover{
+
+background: linear-gradient(to bottom, #29ba08, #07a671);
+
+color: rgb(16, 10, 133);
+
+transform: translateY(-3px);
+
+}
+
+/* MAIN */
+
+main{
+
+width: 90%;
+
+margin: 35px auto;
+
+background-color: rgba(231, 232, 240, 0.97);
+
+padding: 40px;
+
+border-radius: 20px;
+
+box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+
+}
+
+/* TITULOS */
+
+h2{
+
+text-align: center;
+
+font-size: 45px;
+
+color: #060f1c;
+
+margin-bottom: 20px;
+
+}
+
+.frase{
+
+text-align: center;
+
+font-size: 28px;
+
+font-weight: bold;
+
+color: #572c0b;
+
+margin-bottom: 40px;
+
+line-height: 1.6;
+
+}
+
+
+
+.tarjeta:hover{
+
+transform: translateY(-5px);
+
+}
+
+.tarjeta h3{
+
+font-size: 32px;
+
+color: #0d47a1;
+
+margin-bottom: 15px;
+
+text-align: center;
+
+}
+
+.tarjeta h4{
+
+font-size: 24px;
+
+color: #3a1a02;
+
+margin-top: 20px;
+
+margin-bottom: 15px;
+
+}
+
+.tarjeta p{
+
+font-size: 20px;
+
+line-height: 1.9;
+
+text-align: justify;
+
+margin-bottom: 15px;
+
+}
+
+/* FOTO DOCENTE */
+
+.foto-docente{
+
+width: 180px;
+
+height: 180px;
+
+object-fit: cover;
+
+border-radius: 50%;
+
+display: block;
+
+margin: 20px auto;
+
+border: 6px solid #0b0c0e;
+
+box-shadow: 0px 5px 15px rgba(248, 247, 247, 0.948);
+
+transition: 0.3s;
+
+}
+
+.foto-docente:hover{
+
+transform: scale(1.05);
+
+border-color: #ff9800;
+
+}

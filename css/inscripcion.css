@@ -1,0 +1,273 @@
+*{
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+
+body{
+
+background: linear-gradient(to bottom, #03145e, #dad2e0);
+
+font-family: Arial, Helvetica, sans-serif;
+
+color: #222;
+
+}
+
+/* HEADER */
+
+header{
+
+background-color: #08545f;
+
+padding: 25px 30px;
+
+border: 3px solid #2f5fd0;
+
+box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+
+}
+
+/* ENCABEZADO */
+
+.encabezado{
+
+display: flex;
+
+align-items: center;
+
+}
+
+/* LOGO */
+
+.logo{
+
+width: 130px;
+
+margin-right: 40px;
+
+}
+
+/* TITULO */
+
+.encabezado h1{
+
+font-size: 38px;
+
+color: #0a111c;
+
+line-height: 1.3;
+
+}
+
+/* MENU */
+
+nav{
+
+background-color: #070c14;
+
+padding: 15px 40px;
+
+position: sticky;
+
+top: 0;
+
+z-index: 1000;
+
+}
+
+/* LISTA */
+
+nav ul{
+
+list-style: none;
+
+display: flex;
+
+justify-content: flex-end;
+
+gap: 15px;
+
+flex-wrap: wrap;
+
+}
+
+/* BOTONES */
+
+nav a{
+
+text-decoration: none;
+
+background: linear-gradient(to bottom, #29ba08, #07a671);
+
+padding: 14px 22px;
+
+border-radius: 10px;
+
+font-size: 18px;
+
+font-weight: bold;
+
+color: black;
+
+transition: 0.3s;
+
+}
+
+/* HOVER */
+
+nav a:hover{
+
+background: linear-gradient(to bottom, #ffbf59, #ff9800);
+
+color: white;
+
+}
+
+/* MAIN */
+
+main{
+
+width: 90%;
+
+margin: 35px auto;
+
+background-color: rgba(255,255,255,0.97);
+
+padding: 40px;
+
+border-radius: 20px;
+
+box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+
+}
+
+/* TITULOS */
+
+h2{
+
+text-align: center;
+
+font-size: 42px;
+
+color: #0d47a1;
+
+margin-bottom: 20px;
+
+}
+
+/* FRASE */
+
+.frase{
+
+text-align: center;
+
+font-size: 26px;
+
+font-weight: bold;
+
+color: #ff6f00;
+
+margin-bottom: 35px;
+
+}
+
+/* IMAGEN PRINCIPAL */
+
+.imagen-principal{
+
+width: 85%;
+
+display: block;
+
+margin: auto;
+
+border-radius: 20px;
+
+margin-bottom: 35px;
+
+box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+
+}
+
+/* TEXTOS */
+
+.texto{
+
+font-size: 20px;
+
+line-height: 1.9;
+
+text-align: justify;
+
+margin-bottom: 25px;
+
+}
+
+/* PROYECTOS */
+
+.proyecto{
+
+margin-top: 50px;
+
+}
+
+/* CAJAS */
+
+.caja{
+
+background-color: #f5f9ff;
+
+padding: 35px;
+
+border-radius: 20px;
+
+box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+
+}
+
+/* IMAGENES */
+
+.caja img{
+
+width: 100%;
+
+max-height: 450px;
+
+object-fit: cover;
+
+border-radius: 20px;
+
+margin-bottom: 25px;
+
+}
+
+/* SUBTITULOS */
+
+.caja h3{
+
+font-size: 30px;
+
+color: #0d47a1;
+
+margin-top: 20px;
+
+margin-bottom: 15px;
+
+}
+
+/* PARRAFOS */
+
+.caja p{
+
+font-size: 20px;
+
+line-height: 1.9;
+
+text-align: justify;
+
+margin-bottom: 20px;
+
+}
